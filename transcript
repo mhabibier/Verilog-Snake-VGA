@@ -1,0 +1,13 @@
+# Compile of vga_timing.v was successful.
+# Compile of direction_fsm.v was successful.
+# Compile of game_state_fsm.v was successful.
+# Compile of food_lfsr.v was successful.
+# Compile of snake_position.v was successful.
+# Compile of collision_detector.v was successful.
+# Compile of pixel_generator.v was successful.
+# Compile of top_snake.v was successful.
+# Compile of tb_direction_fsm.v was successful.
+# Compile of tb_game_state_fsm.v was successful.
+# Compile of tb_snake_position.v was successful.
+# Compile of tb_vga_timing.v was successful.
+# 12 compiles, 0 failed with no errors.

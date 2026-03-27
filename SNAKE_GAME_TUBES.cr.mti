@@ -1,0 +1,78 @@
+{D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/game_state_fsm.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/game_state_fsm.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module game_state_fsm
+
+Top level modules:
+	game_state_fsm
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/pixel_generator.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/pixel_generator.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module pixel_generator
+
+Top level modules:
+	pixel_generator
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/tb_snake_position.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/tb_snake_position.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_snake_position
+
+Top level modules:
+	tb_snake_position
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/collision_detector.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/collision_detector.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module collision_detector
+
+Top level modules:
+	collision_detector
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/snake_position.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/snake_position.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module snake_position
+
+Top level modules:
+	snake_position
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/tb_vga_timing.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/tb_vga_timing.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_vga_timing
+
+Top level modules:
+	tb_vga_timing
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/tb_game_state_fsm.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/tb_game_state_fsm.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module tb_game_state_fsm
+
+Top level modules:
+	tb_game_state_fsm
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/top_snake.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/top_snake.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module top_snake
+
+Top level modules:
+	top_snake
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/vga_timing.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/vga_timing.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module vga_timing
+
+Top level modules:
+	vga_timing
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/direction_fsm.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/direction_fsm.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module direction_fsm
+
+Top level modules:
+	direction_fsm
+
+} {} {}} {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/food_lfsr.v} {1 {vlog -work work -stats=none {D:/TEL-U/TINGKAT 3/2025/APLIKASI SISTEM DIGITAL/BELAJAR/TUBES/SNAKE_GAME/SUBMODUL/food_lfsr.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module food_lfsr
+
+Top level modules:
+	food_lfsr
+
+} {} {}}

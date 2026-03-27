@@ -1,0 +1,42 @@
+
+`timescale 1ns/1ps
+
+module tb_snake_position;
+    reg clk, rst;
+    reg game_enable;
+    reg [1:0] direction;
+    wire [9:0] head_x, head_y;
+
+    snake_position dut (
+        .clk(clk),
+        .rst(rst),
+        .game_enable(game_enable),
+        .direction(direction),
+        .head_x(head_x),
+        .head_y(head_y)
+    );
+
+    always #5 clk = ~clk;
+
+    initial begin
+        clk = 0;
+        rst = 1;
+        game_enable = 0;
+        direction = 2'b11; // RIGHT
+
+        #20 rst = 0;
+
+        // start game
+        #10 game_enable = 1;
+
+        // move right
+        #50 direction = 2'b00; // UP
+        #50 direction = 2'b10; // LEFT
+        #50 direction = 2'b01; // DOWN
+
+        // stop movement
+        #30 game_enable = 0;
+
+        #50 $stop;
+    end
+endmodule

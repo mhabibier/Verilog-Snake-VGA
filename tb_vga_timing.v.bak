@@ -1,0 +1,31 @@
+
+`timescale 1ns/1ps
+
+module tb_vga_timing;
+    reg clk, rst;
+    wire hsync, vsync;
+    wire [9:0] x, y;
+    wire video_on;
+
+    vga_timing dut (
+        .clk(clk),
+        .rst(rst),
+        .hsync(hsync),
+        .vsync(vsync),
+        .x(x),
+        .y(y),
+        .video_on(video_on)
+    );
+
+    always #5 clk = ~clk;
+
+    initial begin
+        clk = 0;
+        rst = 1;
+
+        #20 rst = 0;
+
+        // simulate some cycles
+        #20000 $stop;
+    end
+endmodule

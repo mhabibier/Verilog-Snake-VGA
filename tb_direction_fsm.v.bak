@@ -1,0 +1,48 @@
+
+`timescale 1ns/1ps
+
+module tb_direction_fsm;
+    reg clk, rst;
+    reg btn_up, btn_down, btn_left, btn_right;
+    wire [1:0] direction;
+
+    // DUT
+    direction_fsm dut (
+        .clk(clk),
+        .rst(rst),
+        .btn_up(btn_up),
+        .btn_down(btn_down),
+        .btn_left(btn_left),
+        .btn_right(btn_right),
+        .direction(direction)
+    );
+
+    // clock 10 ns
+    always #5 clk = ~clk;
+
+    initial begin
+        // init
+        clk = 0;
+        rst = 1;
+        btn_up = 0; btn_down = 0; btn_left = 0; btn_right = 0;
+
+        #20 rst = 0;
+
+        // RIGHT -> UP
+        #10 btn_up = 1; #10 btn_up = 0;
+
+        // UP -> LEFT
+        #20 btn_left = 1; #10 btn_left = 0;
+
+        // LEFT -> DOWN
+        #20 btn_down = 1; #10 btn_down = 0;
+
+        // DOWN -> UP (REVERSE, harus diabaikan)
+        #20 btn_up = 1; #10 btn_up = 0;
+
+        // DOWN -> RIGHT (valid)
+        #20 btn_right = 1; #10 btn_right = 0;
+
+        #50 $stop;
+    end
+endmodule
